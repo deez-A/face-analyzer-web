@@ -1,0 +1,40 @@
+[project]
+name = "face-analyzer-web"
+version = "0.1.0"
+description = "AI-powered facial skin analysis web application"
+readme = "README.md"
+requires-python = ">=3.12.14,<3.13"
+dependencies = [
+    "fastapi>=0.165.2",
+    "httpx>=0.29.0",
+    "mediapipe==1.0.1",
+    "numpy==2.5.2",
+    "opencv-contrib-python==5.0.0.93",
+    "opencv-python==5.0.0.93",
+    "pillow==12.3.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "scikit-image==0.26.0",
+    "scipy==1.18.0",
+    "torch==2.13.0",
+    "torchvision==0.28.0",
+    "ultralytics==8.4.120",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
