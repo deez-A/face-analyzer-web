@@ -132,3 +132,77 @@ GitHub: https://github.com/deez-A
 
 Pending review of research ownership, model licensing,
 and third-party dependencies.
+
+## Core Backend Development Status
+
+Face Analyzer Web is a web adaptation of a biomedical
+engineering research application that combines computer
+vision, deep learning, and structured skincare
+recommendations.
+
+### Project Objectives
+
+- Preserve the original trained AI models.
+- Migrate desktop inference into a modular web backend.
+- Enable CPU-based facial image analysis.
+- Provide deterministic educational recommendations.
+- Integrate an optional local LLM.
+- Deliver a reproducible and testable portfolio project.
+
+### Current Implementation
+
+- YOLOv8 acne lesion detection.
+- Hybrid EfficientNet-B0 skin type classification.
+- MediaPipe facial landmark detection.
+- Three-view analysis orchestration.
+- System-defined acne severity estimation.
+- Static product and lifestyle recommendations.
+- Structured evidence retrieval and safety rules.
+- Automated unit and integration tests.
+
+### Verification
+
+| Metric | Result |
+| --- | --- |
+| Model artifact verification | 3/3 passed |
+| Static recommendation profiles | 15/15 passed |
+| Automated tests | 75/75 passed |
+| Real-image baseline | Passed (single image set) |
+| Clinical validation | Not established |
+
+### Local Development
+
+Install the project dependencies:
+
+    uv sync --locked
+
+Run the automated tests:
+
+    uv run python -m pytest tests/ -q
+
+Run code-quality checks:
+
+    uv run ruff check backend tests
+    uv run ruff format --check backend tests
+
+Real inference requires the authorized model artifacts
+and recommendation JSON resources, which are excluded
+from version control.
+
+### Technical Documentation
+
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Testing and Evaluation](docs/EVALUATION.md)
+- [Model Artifacts](models/README.md)
+
+### Limitations
+
+This application is an educational research prototype
+and is not a clinical diagnostic device.
+
+Lesion counts may include duplicate detections across
+overlapping facial views. Prediction confidence is not
+established as a calibrated probability of correctness.
+
+The API, browser frontend, and Ollama integration are
+under development.

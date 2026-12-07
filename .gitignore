@@ -78,3 +78,9 @@ node_modules/
 *.zip
 *.7z
 *.rar
+
+# Recommendation data pending publication review
+/backend/recommendations/data/*.json
+
+# Private local evaluation data
+/local_data/

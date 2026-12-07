@@ -1,0 +1,5 @@
+from __future__ import annotations
+
+ACNE_IMAGE_SIZE = 640
+ACNE_CONFIDENCE_THRESHOLD = 0.35
+ACNE_IOU_THRESHOLD = 0.5
