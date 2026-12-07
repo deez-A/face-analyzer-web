@@ -1,0 +1,80 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive user data
+Users/
+users_data/
+uploads/
+captures/
+user_data/
+private/
+reports/generated/
+
+# Private test inputs
+tests/fixtures/private/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Trained model artifacts
+*.pt
+*.pth
+*.onnx
+*.task
+*.safetensors
+*.ckpt
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Frontend dependencies
+node_modules/
+
+# Vercel local configuration
+.vercel/
+
+# Backup archives
+*.zip
+*.7z
+*.rar
